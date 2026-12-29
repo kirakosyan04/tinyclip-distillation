@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+huggingface_hub
+ftfy
+regex
+pandas
+numpy
+matplotlib
+Pillow
